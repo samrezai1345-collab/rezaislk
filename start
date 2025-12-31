@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  
+
+    <link rel="apple-touch-icon" type="image/png" href="https://cpwebassets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d01ed509a57814f994c660df9f7a952f3060705ee.png" />
+
+    <meta name="apple-mobile-web-app-title" content="CodePen">
+
+    <link rel="icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico" />
+
+    <link rel="mask-icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg" color="#111" />
+
+
+
+  <meta charset="utf-8">
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+  <title>Surprise </title>
+
+  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/fullpage/fullpage-3f5d2eba435c38fad3be0c972eb70c6c30f714f251dc2d2c8e6968c30ce359f4.css" />
+  
+
+    <link rel="apple-touch-icon" type="image/png" href="https://cpwebassets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d01ed509a57814f994c660df9f7a952f3060705ee.png" />
+
+    <meta name="apple-mobile-web-app-title" content="CodePen">
+
+    <link rel="icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico" />
+
+    <link rel="mask-icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg" color="#111" />
+
+
+
+
+
+  <title>Surprise </title>
+
+  <style>
+    html { font-size: 15px; }
+    html, body { margin: 0; padding: 0; min-height: 100%; }
+    body { height:100%; display: flex; flex-direction: column; }
+    .referer-warning {
+      background: black;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+      padding: 0.75em;
+      color: white;
+      text-align: center;
+      font-family: 'Lato', 'Lucida Grande', 'Lucida Sans Unicode', Tahoma, system-ui, Sans-Serif;
+      line-height: 1.2;
+      font-size: 1rem;
+      position: relative;
+      z-index: 2;
+    }
+    .referer-warning span { font-family: initial; }
+    .referer-warning h1 { font-size: 1.2rem; margin: 0; }
+    .referer-warning a { color: #56bcf9; }
+  </style>
+</head>
+
+  <div id="result-iframe-wrap" role="main">
+    <iframe
+      id="result"
+      srcdoc="<!DOCTYPE html>
+<html lang=&quot;en&quot; >
+
+<head>
+  <meta charset=&quot;UTF-8&quot;>
+  
+
+    <link rel=&quot;apple-touch-icon&quot; type=&quot;image/png&quot; href=&quot;https://cpwebassets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d01ed509a57814f994c660df9f7a952f3060705ee.png&quot; />
+
+    <meta name=&quot;apple-mobile-web-app-title&quot; content=&quot;CodePen&quot;>
+
+    <link rel=&quot;icon&quot; type=&quot;image/x-icon&quot; href=&quot;https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico&quot; />
+
+    <link rel=&quot;mask-icon&quot; type=&quot;image/x-icon&quot; href=&quot;https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg&quot; color=&quot;#111&quot; />
+
+
+
+  
+    <script src=&quot;https://cpwebassets.codepen.io/assets/common/stopExecutionOnTimeout-2c7831bb44f98c1391d6a4ffda0e1fd302503391ca806e7fcc7b9b87197aec26.js&quot;></script>
+
+
+  <title>Surprise </title>
+
+    <link rel=&quot;canonical&quot; href=&quot;https://codepen.io/Rezai-Group/pen/dPXYOyB&quot;>
+  <meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;>
+
+  
+  
+  
+<style>
+:root {
+  --text: #ffffff;
+  --accent: #ffcc66;
+  --card-bg: rgba(0, 0, 0, 0.5);
+  --border: #ffcc66;
+  --light: #ffffff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: &quot;Press Start 2P&quot;, cursive;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #000;
+}
+
+/* --- Общий снег --- */
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(var(--light) 1px, transparent 1px);
+  background-size: 24px 24px, 48px 48px, 12px 12px;
+  -webkit-animation: snow 25s linear infinite;
+          animation: snow 25s linear infinite;
+  opacity: 0.3;
+}
+
+@-webkit-keyframes snow {
+  from {
+    background-position: 0 0, 0 0, 0 0;
+  }
+  to {
+    background-position: 0 800px, 0 400px, 0 1200px;
+  }
+}
+
+@keyframes snow {
+  from {
+    background-position: 0 0, 0 0, 0 0;
+  }
+  to {
+    background-position: 0 800px, 0 400px, 0 1200px;
+  }
+}
+
+/* --- Снег стартового экрана --- */
+.snow-start {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: #fff;
+  font-size: 12px;
+  opacity: 0.8;
+  -webkit-animation: fall linear infinite;
+          animation: fall linear infinite;
+}
+
+@-webkit-keyframes fall {
+  0% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(100vh) translateX(30px);
+  }
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(100vh) translateX(30px);
+  }
+}
+
+/* --- Первый экран --- */
+.start-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 5;
+}
+
+.start-screen h1 {
+  font-size: 16px;
+  color: var(--accent);
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px var(--accent);
+}
+
+#countdown {
+  font-size: 10px;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+
+.start-btn {
+  padding: 16px 34px;
+  font-family: inherit;
+  font-size: 12px;
+  border: 4px solid #000;
+  background: #555;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.start-btn.active {
+  background: var(--accent);
+  color: #000;
+  cursor: pointer;
+  -webkit-animation: blink 1.5s infinite;
+          animation: blink 1.5s infinite;
+}
+
+@-webkit-keyframes blink {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* --- Второй экран --- */
+.container {
+  position: fixed;
+  inset: 0;
+  display: none;
+  opacity: 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(&quot;https://cdna.artstation.com/p/assets/images/images/048/955/282/original/ryan-haight-rainier-valley-large.gif?1651342890&quot;);
+  background-size: cover;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1.2s ease;
+}
+
+.container.show {
+  opacity: 1;
+}
+
+/* --- Карточка --- */
+.card {
+  background: rgba(0, 0, 0, 0.5);
+  border: 4px solid var(--border);
+  padding: 30px;
+  max-width: 520px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 0 40px var(--accent);
+}
+
+h2 {
+  font-size: 12px;
+  color: var(--accent);
+}
+
+p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.gift {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px 0;
+  font-family: inherit;
+  font-size: 11px;
+  background: var(--accent);
+  border: 4px solid #000;
+  cursor: pointer;
+  -webkit-animation: pulse 1.2s infinite alternate;
+          animation: pulse 1.2s infinite alternate;
+}
+
+@-webkit-keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+
+/* --- Пиксельные персонажи --- */
+.pixel {
+  position: absolute;
+  width: 96px;
+  -ms-interpolation-mode: nearest-neighbor;
+      image-rendering: -moz-crisp-edges;
+      image-rendering: pixelated;
+  -webkit-animation: float 3s ease-in-out infinite;
+          animation: float 3s ease-in-out infinite;
+}
+
+.pixel.left {
+  left: -70px;
+  bottom: 40px;
+}
+.pixel.right {
+  right: -70px;
+  top: -30px;
+  -webkit-animation-delay: 1.5s;
+          animation-delay: 1.5s;
+}
+
+@-webkit-keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+</style>
+
+  <script>
+  window.console = window.console || function(t) {};
+</script>
+
+  
+  
+</head>
+
+<body translate=&quot;no&quot;>
+  <!DOCTYPE html>
+<html lang=&quot;ru&quot;>
+
+<head>
+  <meta charset=&quot;UTF-8&quot;>
+  <title>Happy New Year!</title>
+
+  <link href=&quot;https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap&quot; rel=&quot;stylesheet&quot;>
+</head>
+
+<body>
+
+  <div class=&quot;snow-start&quot; id=&quot;snowStart&quot;></div>
+  <div class=&quot;snow&quot;></div>
+
+  <audio id=&quot;bgMusic&quot; loop>
+    <source src=&quot;https://assets.mixkit.co/music/preview/mixkit-festive-holiday-christmas-1226.mp3&quot; type=&quot;audio/mpeg&quot;>
+  </audio>
+
+  <audio id=&quot;giftSound&quot;>
+    <source src=&quot;https://assets.mixkit.co/sfx/preview/mixkit-magic-chime-2863.mp3&quot; type=&quot;audio/mpeg&quot;>
+  </audio>
+
+  <div class=&quot;start-screen&quot; id=&quot;start&quot;>
+    <h1>LEVEL UP: 2026</h1>
+    <div id=&quot;countdown&quot;>Загрузка...</div>
+    <button class=&quot;start-btn&quot; id=&quot;startBtn&quot;>▶ START</button>
+  </div>
+
+  <div class=&quot;container&quot; id=&quot;game&quot;>
+    <img class=&quot;pixel left&quot; src=&quot;https://opengameart.org/sites/default/files/16x16%20rpg%20character.png&quot;>
+
+    <div class=&quot;card&quot;>
+      <h2>🎄 С НОВЫМ 2026 ГОДОМ 🎄</h2>
+      <p>
+        ДОРОГОЙ ПАПА,<br><br>
+        ТЫ — ГЛАВНЫЙ ГЕРОЙ ЭТОЙ ИГРЫ.<br>
+        СПАСИБО ЗА ЗАЩИТУ, СИЛУ<br>
+        И ПОДДЕРЖКУ КАЖДЫЙ ДЕНЬ.<br><br>
+        ПУСТЬ 2026 ПРИНЕСЁТ<br>
+        СПОКОЙСТВИЕ, РАДОСТЬ<br>
+        И НОВЫЕ ПОБЕДЫ.
+      </p>
+      <button class=&quot;gift&quot; id=&quot;giftBtn&quot;>НАЖМИ</button>
+    </div>
+
+    <img class=&quot;pixel right&quot; src=&quot;https://opengameart.org/sites/default/files/16x16%20rpg%20character.png&quot;>
+  </div>
+
+</body>
+
+</html>
+  
+    <script id=&quot;rendered-js&quot; >
+const startBtn = document.getElementById(&quot;startBtn&quot;);
+const startScreen = document.getElementById(&quot;start&quot;);
+const game = document.getElementById(&quot;game&quot;);
+const bgMusic = document.getElementById(&quot;bgMusic&quot;);
+const giftBtn = document.getElementById(&quot;giftBtn&quot;);
+const giftSound = document.getElementById(&quot;giftSound&quot;);
+const countdownEl = document.getElementById(&quot;countdown&quot;);
+const snowStart = document.getElementById(&quot;snowStart&quot;);
+
+// Снежинки на стартовом экране
+for (let i = 0; i < 50; i++) {
+  const snowflake = document.createElement(&quot;div&quot;);
+  snowflake.className = &quot;snowflake&quot;;
+  snowflake.textContent = &quot;❄&quot;;
+  snowflake.style.left = Math.random() * 100 + &quot;vw&quot;;
+  snowflake.style.fontSize = Math.random() * 10 + 8 + &quot;px&quot;;
+  snowflake.style.animationDuration = Math.random() * 5 + 5 + &quot;s&quot;;
+  snowStart.appendChild(snowflake);
+}
+
+// Таймер до 1 января 2026
+const targetDate = new Date(&quot;2026-01-01T00:00:00&quot;).getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const distance = targetDate - now;
+
+  if (distance <= 0) {
+    countdownEl.textContent = &quot;С НОВЫМ ГОДОМ!&quot;;
+    startBtn.classList.add(&quot;active&quot;);
+    return;
+  }
+
+  const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const h = Math.floor(distance / (1000 * 60 * 60) % 24);
+  const m = Math.floor(distance / (1000 * 60) % 60);
+  const s = Math.floor(distance / 1000 % 60);
+
+  countdownEl.textContent = `${d}д ${h}ч ${m}м ${s}с`;
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// Переход к поздравлению
+startBtn.onclick = () => {
+  if (!startBtn.classList.contains(&quot;active&quot;)) return;
+
+  startScreen.style.display = &quot;none&quot;;
+  game.style.display = &quot;flex&quot;;
+  setTimeout(() => game.classList.add(&quot;show&quot;), 50);
+  bgMusic.play();
+};
+
+// Кнопка подарка
+giftBtn.onclick = () => {
+  giftSound.play();
+  alert(&quot;🎉 С REZAIS 2026, Happy New Year! ❤️&quot;);
+};
+//# sourceURL=pen.js
+  </script>
+
+  
+</body>
+
+</html>
+"
+      sandbox="allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-navigation-by-user-activation" allow="accelerometer *; ambient-light-sensor *; camera *; display-capture *; encrypted-media *; geolocation *; gyroscope *; microphone *; midi *; payment *; serial *; vr *; web-share *; xr-spatial-tracking *" allowTransparency="true"
+      allowpaymentrequest="true" allowfullscreen="true" class="result-iframe">
+      </iframe>
+  </div>
+
+</body>
+
+</html>
